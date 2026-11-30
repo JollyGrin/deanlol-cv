@@ -14,7 +14,7 @@ export default function Home() {
     <main className="px-4 pb-4 flex flex-col gap-8">
       <div className="max-w-[450px] mx-auto">
         {/* ## HERO */}
-        <div className="grid place-items-center h-[15vh]">
+        <div className="grid place-items-center min-h-[15vh] pt-6 pb-6">
           <div className="flex flex-col gap-2">
             <h1 className="text-5xl text-center">dean</h1>
             <div className="flex text-2xl gap-2 justify-center">
@@ -26,6 +26,15 @@ export default function Home() {
                 <IconLinkedIn className={iconStyle} />
               </Link>
             </div>
+            <p className="text-center mt-2">
+              Senior front-end developer
+              <span className="font-mono text-sm opacity-70 block">
+                React * Next.js * TypeScript
+              </span>
+            </p>
+            <p className="text-center text-sm opacity-70">
+              Open to front-end roles around Haarlem/Amsterdam or remote
+            </p>
           </div>
         </div>
 
@@ -38,7 +47,7 @@ export default function Home() {
       </div>
 
       <div className="flex flex-col md:flex-row gap-10 md:justify-center max-w-[900px] mx-auto">
-        <div className="w-full flex flex-col items-center order-last md:order-first">
+        <div className="w-full flex flex-col items-center">
           <h4 className="underline mb-2">worked at</h4>
           <JobRecords />
         </div>

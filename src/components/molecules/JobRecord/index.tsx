@@ -21,13 +21,23 @@ const JobRecord = (props: Job) => {
     >
       <p className="text-mono font-bold">{props.date}</p>
       <div className="w-full grid grid-cols-[1fr_10fr] gap-2">
-        <img
-          src={props.logo}
-          className="w-[2rem] h-[2rem] rounded-full overflow-hidden"
-        />
+        {props.logo ? (
+          <img
+            src={props.logo}
+            alt=""
+            className="w-[2rem] h-[2rem] rounded-full overflow-hidden"
+          />
+        ) : (
+          <div
+            aria-hidden
+            className="w-[2rem] h-[2rem] rounded-full bg-shadow grid place-items-center font-bold text-sm"
+          >
+            {props.name.charAt(0).toUpperCase()}
+          </div>
+        )}
         <div className="flex flex-col gap-2">
           <ExternalLink name={props.name} url={props.url} />
-          <p className="break-all">{props.pitch}</p>
+          <p className="break-words">{props.pitch}</p>
           <div
             key={props.name}
             className="flex font-mono items-center gap-0 flex-wrap tracking-tighter"

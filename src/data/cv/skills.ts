@@ -17,6 +17,7 @@ import {
   SiTailwindcss as IconTailwind,
   SiEthereum as IconEthereum,
   SiSolana as IconSolana,
+  SiTypescript as IconTypescript,
 } from "react-icons/si";
 
 import { BsFillMotherboardFill as IconAI } from "react-icons/bs";
@@ -38,6 +39,7 @@ export const SKILLS = () => [
 export const SKILL_MAP: [string, IconType][] = [
   [SKILL.REACT, IconReact],
   [SKILL.NEXTJS, IconNext],
+  [SKILL.TYPESCRIPT, IconTypescript],
   [SKILL.REACTQUERY, IconReactQuery],
   [SKILL.ANGULAR, IconAngular],
   [SKILL.PANDA, IconPanda],

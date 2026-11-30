@@ -15,6 +15,7 @@ export enum SKILL {
   SVELTE = "svelte",
   TAILWIND = "tailwind",
   THREE = "three.js",
+  TYPESCRIPT = "typescript",
   WAGMI = "wagmi.sh",
   WEBSOCKET = "websocket",
   OLLAMA = "ollama-ai",

@@ -15,8 +15,8 @@
 \hypersetup{
     pdftitle={Resume - Dean Masley},
     pdfauthor={Dean Masley},
-    pdfsubject={Frontend developer \& Design},
-    pdfkeywords={frontend developer, design},
+    pdfsubject={Senior Front-end Developer (React, Next.js, TypeScript)},
+    pdfkeywords={front-end developer, react, next.js, typescript},
     pdfcreator={LaTeX},
     pdfproducer={pdfTeX}
 }
@@ -149,7 +149,7 @@
 }
 
 \newcommand{\skillBlock}[2]{%
-    \begin{minipage}[t]{0.31\textwidth}
+    \begin{minipage}[t]{\linewidth}
         {\bodyDefault{\textbf{\textcolor{textPrimary}{#1}}}}\par
         \spacingxxs
         {\bodyDefault{#2}}%
@@ -215,9 +215,8 @@
 
 \begin{document}
 
-\resumeHeader{Dean Masley}{Frontend Developer, Design (2d \& 3d) \& Biz-Dev}{
+\resumeHeader{Dean Masley}{Senior Front-end Developer (React, Next.js, TypeScript)}{
     \href{mailto:dean@dean.lol}{\textcolor{textTertiary}{dean@dean.lol}} \\[0.15\baseunit]
-    \href{tel:+31640490432}{\textcolor{textTertiary}{+31 6 40490432}} \\[0.15\baseunit]
     \href{https://github.com/jollygrin}{\textcolor{linkColor}{GitHub}} \textbullet{}
     \href{https://linkedin.com/in/dmasley}{\textcolor{linkColor}{LinkedIn}} \\[0.15\baseunit]
     \href{https://cv.dean.lol}{\textcolor{linkColor}{cv.dean.lol}} \\[0.15\baseunit]
@@ -225,7 +224,9 @@
 
 \sectionHeading{Professional Summary}
 
-\summary{Dynamic entrepreneur with a proven track record of cofounding impactful ventures and evolving into a multifaceted professional with expertise in business development, design, and frontend development. Starting with leadership roles in international nonprofits and startups, I honed skills in creating compelling narratives, strategic partnerships, and innovative products. Transitioning to tech, I mastered frontend development over five years, building complex platforms in the financial planning, insurance, and pension sectors. Outside of work, I push creative and technical boundaries through side projects, such as developing a metaverse club (3d design, code, attendance tracking systems, ethereum OAuth, NFT bulk distributions, organizing artists from across the world, 2+ years of shows every month) and boardgame simulators that can be played online with friends. Passionate about leveraging technology and design to turn ambitious (or just fun) ideas into reality.}
+\summary{Senior front-end developer who builds web products from design to deploy: React, Next.js, Svelte, TypeScript, Tailwind and Three.js, with GraphQL/Postgres APIs behind them. Most recently front-end lead at a Web3 data platform (Enter The Grid), where I built self-serve portals, a white-label directory platform, internal admin tooling and the public discovery site, and designed AI-agent workflows that turned tickets into reviewed pull requests. English native, Dutch conversational.
+
+\textbf{Open to front-end roles around Haarlem/Amsterdam or remote.}}
 
 \spacingsm
 % \sectionHeading{Technical Expertise}
@@ -237,23 +238,26 @@
         Blender (3d modeling) \\
         Davinci Resolve (Video editing) \\
     } &
-    \skillBlock{Frontend Frameworks}{
-        Next.js / React \\
-        Svelte(kit) \\
-        Angular \\
-        Decentraland SDK
+    \skillBlock{Front-end}{
+        React / Next.js \\
+        TypeScript \\
+        Svelte(kit) / Angular \\
+        Tailwind / Chakra / CSS \\
+        Three.js
     } &
-    \skillBlock{Proficient}{
-        React-query (tanstack) \\
-        Tailwind / Chakra / Vanilla CSS \\
-        Three.js \\
-        Eth/Solana Dapps
-    } &
-    \skillBlock{ }{
-        Unit testing (jest) \\
-        Browser automation / E2E (pupeteer/cyprus) \\
-        OAuth2.0 \& API Security \\
+    \skillBlock{Engineering}{
+        Debugging \& performance \\
+        Data \& API design \\
+        GraphQL / Postgres \\
+        OAuth2.0 \& API security \\
         Websockets
+    } &
+    \skillBlock{Process}{
+        AI-agent workflows for development \\
+        Code review \& testing \\
+        ($\sim$1,000 pull requests) \\
+        Unit testing (Jest) \\
+        E2E (Puppeteer / Cypress)
     }
 \end{tabular}
 
@@ -261,17 +265,37 @@
 \spacingsm
 \sectionHeading{Professional Experience}
 
-\company[Compliant pension \& insurance ecosystem infrastructure]{Hyfen}{Amsterdam, Netherlands}
+\company[Web3 data platform]{Enter The Grid B.V.}{Netherlands}
 
-\role{Frontend Engineer}{2020}{2024}
+\role{Front-end Developer (Front-end Lead)}{Mar 2026}{Oct 2026}
 \begin{customItemize}
+    \achievement[Portals]{Built the self-serve Network Portal and a white-label directory platform.}
+    \achievement[Internal Tools]{Built the internal data-admin portal, including performance work.}
+    \achievement[Discovery Site]{Built the public discovery site: SEO, sitemaps and AI-agent access.}
+    \achievement[Services]{Built an OG-image service and a shared analytics package.}
+    \achievement[AI Workflow]{Designed an AI-agent workflow that turned tickets into reviewed pull requests.}
+\end{customItemize}
+
+\company[Own business]{deancafe}{Netherlands}
+
+\role{Freelance Front-end Developer}{Jan 2025}{Feb 2026}
+\begin{customItemize}
+    \achievement[Freelance]{Freelance design and front-end development.}
+    \achievement[Enter The Grid]{Largest client: contract work Jul 2025 -- Feb 2026, before joining them as an employee.}
+\end{customItemize}
+
+\company[Fintech agency: web platforms for pension transfers and insurance]{Hyfen}{Amsterdam, Netherlands}
+
+\role{Front-end Developer}{Sep 2020}{Feb 2025}
+\begin{customItemize}
+    \achievement[Customer Flows]{Built customer-facing flows and forms connected to back-end APIs, reliable and accessible for a broad audience.}
     \achievement[Authorization]{Integrated Azure (MSAL) for secure and compliant login authorization.}
     \achievement[Code Quality]{Delivered high-quality code with >80\% unit test coverage, ensuring reliability through refactoring.}
     \achievement[API Handling]{Implemented robust API handling, including caching, token management, file uploads, and error handling.}
     \achievement[Typesafety]{Developed custom tooling to generate type files, streamlining frontend-backend collaboration.}
     \achievement[Style Systems]{Built reusable style systems for consistent, design-accurate UI across projects.}
     \achievement[Client/Server]{Worked on client- and server-rendered components, resolving hydration errors and enhancing security.}
-    \achievement[Collaboration]{Collaborated with cross-functional teams to align business requirements, design, and backend workflows.}
+    \achievement[Collaboration]{Worked in a product team with designers and back-end developers (React, Next.js, Git).}
 \end{customItemize}
 
 \company[Crowdfund sustainable energy and reduce your energy bill]{NestEgg}{Heerlen, Netherlands}
@@ -283,6 +307,7 @@
     \achievement[Product Delivery]{Led the end-to-end process from ideation to launch, allowing users to crowdfund projects and reduce energy bills.}
 \end{customItemize}
 
+\clearpage
 \company[International nonprofit empowering students to launch blockchain clubs]{Blockchain Education Network}{Global}
 
 \role{Executive Director}{2015}{2017}
@@ -295,9 +320,6 @@
     \achievement[Branding]{Revitalized branding with a new logo, website, and marketing materials, positioning the organization for growth.}
 \end{customItemize}
 
-
-\spacingxl
-\spacingxl
 
 \sectionHeading{Passion Projects}
 
@@ -347,7 +369,7 @@
 % ------------------ Education ------------------ %
 \sectionHeading{Education}
 
-\education{Bachelor Marketing}{University of Delaware}{2012 -- 2016}{Delaware, USA}{Minor in German}
+\education{Bachelor Marketing}{University of Delaware}{2012 -- 2017}{Newark, DE, USA}{Minor in German}
 
 \spacingsm
 

@@ -27,7 +27,8 @@ const mono = localFont({
 
 export const metadata: Metadata = {
   title: "cv: dean.lol",
-  description: "web, design, 3d",
+  description:
+    "Dean Masley: senior front-end developer (React, Next.js, TypeScript). Open to front-end roles around Haarlem/Amsterdam or remote.",
 };
 
 export default function RootLayout({
