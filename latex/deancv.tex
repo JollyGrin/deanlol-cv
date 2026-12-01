@@ -16,7 +16,7 @@
     pdftitle={Resume - Dean Masley},
     pdfauthor={Dean Masley},
     pdfsubject={Senior Front-end Developer (React, Next.js, TypeScript)},
-    pdfkeywords={front-end developer, react, next.js, typescript},
+    pdfkeywords={front-end developer, react, next.js, typescript, go, node.js, postgres},
     pdfcreator={LaTeX},
     pdfproducer={pdfTeX}
 }
@@ -245,19 +245,20 @@
         Tailwind / Chakra / CSS \\
         Three.js
     } &
-    \skillBlock{Engineering}{
-        Debugging \& performance \\
-        Data \& API design \\
-        GraphQL / Postgres \\
-        OAuth2.0 \& API security \\
-        Websockets
+    \skillBlock{Back-end}{
+        Go \\
+        Node.js (Hono, Express) \\
+        Postgres / Prisma \\
+        GraphQL \\
+        Websockets / Stripe \\
+        Docker / Railway / Cloudflare
     } &
     \skillBlock{Process}{
-        AI-agent workflows for development \\
-        Code review \& testing \\
-        ($\sim$1,000 pull requests) \\
-        Unit testing (Jest) \\
-        E2E (Puppeteer / Cypress)
+        AI-agent workflows (Claude Code) \\
+        Code review ($\sim$1,000 PRs) \\
+        Debugging \& performance \\
+        Data \& API design \\
+        Vitest / Jest / Playwright
     }
 \end{tabular}
 
@@ -313,26 +314,36 @@
 \role{Executive Director}{2015}{2017}
 \begin{customItemize}
     \achievement[Global Growth]{Expanded the network to over 200 student-led blockchain clubs across North America, Europe, and Asia.}
-    \achievement[Decentralized Leadership]{Adopted a swarmwise organizational model, empowering local leaders to scale independently.}
     \achievement[Advocacy]{Delivered high-profile speeches, including TED Talks and international summits, to promote blockchain education.}
     \achievement[Fundraising]{Raised over \$125k in donations to support organizational growth and global events.}
-    \achievement[Team Leadership]{Managed an 8-member executive team to oversee outreach, events, and administrative operations.}
-    \achievement[Branding]{Revitalized branding with a new logo, website, and marketing materials, positioning the organization for growth.}
 \end{customItemize}
 
 
 \sectionHeading{Passion Projects}
 
+\company[Open-source orchestrator for AI coding agents (Go)]{grove}{\href{https://jollygrin.github.io/grove/}{jollygrin.github.io/grove}}
+
+\role{Creator}{2026}{Present}
+\begin{customItemize}
+    \achievement[Agent Workflow]{Turns a ticket into a git worktree and an autonomous Claude Code worker that comes back as a reviewed pull request.}
+    \achievement[Model Routing]{Routes rote work to small models and reasoning to frontier ones; runs one fleet across laptop and VPS.}
+    \achievement[Shipping]{CLI/TUI in Go with prebuilt releases; 240+ merged pull requests.}
+\end{customItemize}
+
+\company[Board games in the browser with 3D tables: a table is just a link]{table.place}{\href{https://table.place}{table.place}}
+
+\role{Creator}{2025}{Present}
+\begin{customItemize}
+    \achievement[3D]{Built a browser tabletop with Svelte and Three.js (Threlte); no installs, no accounts.}
+    \achievement[Multiplayer]{Shareable lobbies backed by a self-hosted game server.}
+\end{customItemize}
+
 \company[Play the card game Sorcery TCG online in the browser | ~1100 users/mo]{Spells Bar}{spells.bar}
 
 \role{Creator}{2024}{Present}
 \begin{customItemize}
-    \achievement[Inspiration]{Identified a gap for an accessible way to play Sorcery TCG online and created a solution.}
     \achievement[Websockets]{Implemented multiplayer functionality using websockets, enabling lobby creation and real-time gameplay.}
     \achievement[CSS Grid]{Designed a complex CSS Grid system to manage and display 36+ card slots dynamically.}
-    \achievement[Drag-and-Drop]{Developed smooth drag-and-drop interactions for intuitive card placement in designated zones.}
-    \achievement[User-Centric Iteration]{Rapidly improved the platform based on user feedback, addressing pain points to ensure stability.}
-    \achievement[Sustainability]{Built a static site hosted on GitHub Pages, with a lightweight and easily swappable server backend.}
 \end{customItemize}
 
 \company[Metaverse club streaming live artists from around the globe | ~400 users/mo]{Innkeeper}{Decentraland}
@@ -340,12 +351,8 @@
 \role{Creator}{2021}{Present}
 \begin{customItemize}
     \achievement[Dynamic Venues]{Designed and modeled 3D venues in Blender, updating regularly to keep the experience fresh.}
-    \achievement[Creative Rewards]{Produced weekly 3D cover art and distributed 22+ months of free music NFTs to attendees as rewards.}
-    \achievement[Ethereum Integration]{Secured land ownership and safely managed deployments using Ethereum CLI tools.}
-    \achievement[Custom Features]{Built metaverse functionality, including attendance tracking, VIP zones, dynamic banners, and interactive elements with Decentraland SDK.}
+    \achievement[Custom Features]{Built attendance tracking, VIP zones and interactive elements with the Decentraland SDK.}
     \achievement[Artist Network]{Curated and grew a roster of 100+ artists, hosting weekly live performances from around the world.}
-    \achievement[Data Management]{Developed a PostgreSQL database to manage attendance, artist records, payments, and event scheduling.}
-    \achievement[Music NFTs]{Led the creation and automation of music NFT distributions, using scripts to streamline bulk blockchain transactions on Polygon.}
     \achievement[Grant Recognition]{Secured grant funding to pay artists for six months, providing consistent, paid opportunities for performers.}
 \end{customItemize}
 
@@ -356,9 +363,6 @@
     \achievement[Inspiration]{Created an open-source browser-based version of Unmatched during COVID, offering a free alternative to a paid desktop app.}
     \achievement[Partnership]{Gained permission from the board game's creators to build a noncommercial, open-source simulator.}
     \achievement[Real-Time Gameplay]{Built a GO backend with websockets and a Next.js frontend to enable multiplayer games with persistence.}
-    \achievement[Interactive Board]{Leveraged the Canvas API to create drag-and-drop functionality for real-time token movements.}
-    \achievement[User-Centric Iteration]{Improved the platform iteratively based on user feedback, enhancing performance and usability.}
-    \achievement[Longevity]{Refactored the app for static generation and hosted on GitHub Pages, with an easily deployable backend to ensure future maintainability.}
 \end{customItemize}
 
 
